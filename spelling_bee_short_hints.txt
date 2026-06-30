@@ -1,0 +1,15 @@
+[spelling_bee_short_hints]
+
+Homepage only — compact hints demo (2 letter rows, limited prefixes).
+
+Optional attributes:
+  date         = today, yesterday, or YYYY-MM-DD (default: latest puzzle)
+  letter_limit = max letter rows, 1–2 (default 2)
+  prefix_limit = max two-letter prefixes per row, 1–5 (default 3)
+  hints_page   = custom URL for "View all hints" (default: puzzle post permalink)
+  link_text    = link label (default: View all hints)
+
+Examples:
+[spelling_bee_short_hints]
+[spelling_bee_short_hints date="today" prefix_limit="2"]
+[spelling_bee_short_hints hints_page="/spelling-bee-hints/" link_text="See full hints"]

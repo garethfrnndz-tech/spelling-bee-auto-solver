@@ -1,0 +1,5 @@
+[spelling_bee_hexagon]
+[spelling_bee_hexagon date="2026-02-25"]
+[spelling_bee_hexagon id="123"]
+
+Attributes: id, date (optional). Latest puzzle if both omitted.

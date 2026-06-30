@@ -1,0 +1,5 @@
+[spelling_bee_answers]
+[spelling_bee_answers date="2026-02-25"]
+[spelling_bee_answers id="123"]
+
+Attributes: id, date (optional). Latest puzzle if both omitted.

@@ -1,0 +1,162 @@
+Spelling Bee Auto Solver – Shortcodes
+=====================================
+
+Use these shortcodes in posts or pages. Where supported, omit both id and date to use the latest puzzle.
+
+Common attributes (where supported):
+  id   = Post ID of the Spelling Bee puzzle post
+  date = Puzzle date: today, yesterday, or YYYY-MM-DD (e.g. date="2026-03-13")
+
+
+1. [spelling_bee_summary]
+   Shows summary: Today's Pangram count, Total Answers, Highest Puzzle Score, Points to Reach Genius.
+   Attributes: id, date
+   Example: [spelling_bee_summary]  [spelling_bee_summary date="2026-03-13"]
+
+
+2. [spelling_bee_hexagon]
+   Displays the honeycomb: one center letter (yellow) and six outer letters (gray).
+   Attributes: id, date
+   Example: [spelling_bee_hexagon]  [spelling_bee_hexagon date="2026-03-13"]
+
+
+3. [spelling_bee_pangrams]
+   Lists pangrams with letter-by-letter reveal.
+   Attributes: id, date
+   Example: [spelling_bee_pangrams]  [spelling_bee_pangrams date="2026-03-13"]
+
+
+4. [spelling_bee_pangram_hints]
+   Limited hints: first-letter counts and sample two-letter prefix hints with three-letter breakdown, plus optional link to full hints page.
+   Attributes: id, date, limit (max two-letter rows, default 8), hints_page, link_text
+   Example: [spelling_bee_pangram_hints]  [spelling_bee_pangram_hints limit="8" hints_page="/hints/" link_text="View all hints"]
+
+
+5. [spelling_bee_answers]
+   Lists all answers grouped by word length (4, 5, 6, 7, 8+ letters) with score badges. Pangrams highlighted.
+   Attributes: id, date
+   Example: [spelling_bee_answers]  [spelling_bee_answers date="2026-03-13"]
+
+
+6. [spelling_bee_hints]
+   Full hints: date-aware intro paragraph (Today / Yesterday / specific date), First One/Two/Three Letters, Letter Distribution table.
+   Attributes: id, date
+   Example: [spelling_bee_hints]  [spelling_bee_hints date="2026-03-13"]
+
+
+7. [spelling_bee_histogram]
+   Both bar charts: "Length of Words in this Puzzle" and "Points Available by Length". Hover bar to see words.
+   Attributes: id, date
+   Example: [spelling_bee_histogram]  [spelling_bee_histogram date="2026-03-13"]
+
+
+8. [spelling_bee_histogram_words]
+   Only "Length of Words in this Puzzle" bar chart. Hover bar to see words.
+   Attributes: id, date
+   Example: [spelling_bee_histogram_words]
+
+
+9. [spelling_bee_histogram_points]
+   Only "Points Available by Length in this Puzzle" bar chart. Hover bar to see words.
+   Attributes: id, date
+   Example: [spelling_bee_histogram_points]
+
+
+10. [spelling_bee_histogram_global]
+    Global word-length stats: two side-by-side bar charts – "Length of All Answers" and "Length of Unique Answers" across all puzzles.
+    No puzzle-specific attributes.
+    Example: [spelling_bee_histogram_global]
+
+
+11. [spelling_bee_definitions]
+    Definitions & Synonyms: Pangrams and Answers tables with Word (reveal), Definitions, Synonyms. Reveal buttons for text.
+    Attributes: id, date
+    Example: [spelling_bee_definitions]  [spelling_bee_definitions date="2026-03-13"]
+
+
+12. [spelling_bee_letters_history]
+    "Haven't I seen these letters before?" – Center letter frequency and Valid letter frequency bar charts. Hover for dates.
+    Attributes: id, date
+    Example: [spelling_bee_letters_history]
+
+
+13. [spelling_bee_letters_history_center]
+    Center letter frequency only: how often each letter A–Z has been the center letter. Hover for dates.
+    Attributes: id, date
+    Example: [spelling_bee_letters_history_center]
+
+
+14. [spelling_bee_letters_history_valid]
+    Valid letter frequency only: how often each letter has appeared in the puzzle (any of 7 letters). Hover for dates.
+    Attributes: id, date
+    Example: [spelling_bee_letters_history_valid]
+
+
+15. [spelling_bee_today_yesterday]
+    Table showing only today and yesterday puzzles (date, letters, link to post).
+    No attributes.
+    Example: [spelling_bee_today_yesterday]
+
+
+16. [spelling_bee_date_picker]
+    Dropdown of all saved puzzle dates. When the visitor picks a date, puzzle data loads automatically.
+    Attributes: target (CSS selector, default #sbas-puzzle-bundle), mode (ajax or reload, default ajax), date (initial date)
+    Use with [spelling_bee_puzzle_bundle] for AJAX loading, or with individual shortcodes and mode="reload".
+    Example:
+      [spelling_bee_date_picker]
+      [spelling_bee_puzzle_bundle]
+
+
+17. [spelling_bee_puzzle_bundle]
+    Renders summary, hexagon, answers, pangram hints, pangrams, hints, and definitions for one date.
+    Attributes: date (today, yesterday, YYYY-MM-DD, or omit to use ?date= URL param)
+    Example: [spelling_bee_puzzle_bundle]  [spelling_bee_puzzle_bundle date="2026-06-11"]
+
+
+18. [spelling_bee_other_answers]
+    Valid dictionary words (from plugin dictionary file) that are not in today's official answers. Two-column list.
+    Attributes: id, date
+    Example: [spelling_bee_other_answers]
+
+
+19. [spelling_bee_common_words]
+    Most common words across all Bee puzzles (how many puzzles each word appears in). Two-column list, max 50 words.
+    No puzzle-specific attributes.
+    Example: [spelling_bee_common_words]
+
+
+20. [spelling_bee_hive_lookup]
+    Interactive hive: user enters 7 letters (center + 6 outer). Buttons: Get Hints →, Get All Answers →. If puzzle exists in DB, redirects to its hint or answers page; else shows hints/answers from dictionary on the same page. Auto-advance cursor between letter inputs; letters shown in caps.
+    No attributes.
+    Example: [spelling_bee_hive_lookup]
+
+
+21. [spelling_bee_intro]
+    Single paragraph only: pangram count, perfect pangram count, total answers, highest score (Queen Bee), and whether puzzle is a Bingo. Date-aware: "Today's puzzle has...", "Yesterday's Spelling Bee featured...", or "{Weekday, Month Day, Year}'s Spelling Bee featured...".
+    Attributes: id, date
+    Example: [spelling_bee_intro]  [spelling_bee_intro date="2026-03-13"]
+
+
+---
+Quick reference – all shortcode names:
+  spelling_bee_summary
+  spelling_bee_hexagon
+  spelling_bee_pangrams
+  spelling_bee_pangram_hints
+  spelling_bee_answers
+  spelling_bee_hints
+  spelling_bee_histogram
+  spelling_bee_histogram_words
+  spelling_bee_histogram_points
+  spelling_bee_histogram_global
+  spelling_bee_definitions
+  spelling_bee_letters_history
+  spelling_bee_letters_history_center
+  spelling_bee_letters_history_valid
+  spelling_bee_today_yesterday
+  spelling_bee_date_picker
+  spelling_bee_puzzle_bundle
+  spelling_bee_other_answers
+  spelling_bee_common_words
+  spelling_bee_hive_lookup
+  spelling_bee_intro
